@@ -1,0 +1,4 @@
+Revenue = COALESCE(CALCULATE(SUM(facts[amount]), KEEPFILTERS(facts[status] = "Delivered")), 0)
+Fulfillment = DIVIDE(COALESCE(CALCULATE(COUNTROWS(facts), KEEPFILTERS(facts[status] = "Delivered")), 0), COUNTROWS(facts))
+Mean rating = AVERAGE(facts[rating])
+Customers = DISTINCTCOUNT(facts[customer])

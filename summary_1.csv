@@ -1,0 +1,4 @@
+delivery,orders,mean_rating,revenue
+On time,2734,4.31,12371650
+Late,1548,3.3,7215232
+Unfulfilled,718,,0
